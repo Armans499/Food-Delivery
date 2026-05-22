@@ -1,0 +1,125 @@
+*{
+   margin:0;
+   padding:0;
+   box-sizing:border-box;
+}
+body{
+   font-family:Arial, sans-serif;
+}
+/* PAGE */
+.register-page{
+   height:100vh;
+   display:flex;
+   justify-content:center;
+   align-items:center;
+   background-image:
+   linear-gradient(rgba(0,0,0,0.60),
+   rgba(0,0,0,0.60)),
+   url('../images/login-img.png');
+   background-size:cover;
+   background-position:center;
+   background-repeat:no-repeat;
+   overflow:hidden;
+   padding:10px;
+}
+/* CARD */
+.register-card{
+   width:100%;
+   max-width:420px;
+   background:rgba(0,0,0,0.45);
+   border:1px solid rgba(255,193,7,0.25);
+   border-radius:24px;
+   backdrop-filter:blur(14px);
+   box-shadow:
+   0 0 20px rgba(255,193,7,0.15),
+   0 0 40px rgba(0,0,0,0.45);
+   padding:24px 22px;
+    text-align:center;
+}
+/* LOGO */
+ .logo-box{
+   width:50px;
+   height:50px;
+   border-radius:50%;
+   margin:auto;
+   display:flex;
+   justify-content:center;
+   align-items:center;
+   background:rgba(255,255,255,0.05);
+   border:1px solid rgba(255,255,255,0.12);
+}
+.logo-box i{
+   color:#ffc107;
+   font-size:30px;
+}
+/* TEXT */
+.welcome-text{
+   color:white;
+   font-size:42px;
+   font-weight:700;
+}
+.sub-text{
+   margin-top:8px;
+   color: #ffc107;
+   font-size:14px;
+}
+/* INPUT */
+.input-box{
+   position:relative;
+}
+.icon{
+   position:absolute;
+   top:50%;
+   left:18px;
+   transform:translateY(-50%);
+   color:#cfcfcf;
+}
+.form-control{
+   height:42px;
+   background:rgba(255,255,255,0.08) !important;
+   border:1px solid rgba(255,255,255,0.12) !important;
+   border-radius:14px;
+   color:white !important;
+   padding-left:50px;
+   font-size:13px;
+}
+.form-control::placeholder{
+   color:#bdbdbd;
+}
+.form-control:focus{
+   background:rgba(255,255,255,0.12) !important;
+   border-color:#ffc107 !important;
+   box-shadow:0 0 12px rgba(255,193,7,0.30) !important;
+}
+/* BUTTON */
+  .btn-register{
+   height:46px;
+}
+.btn-register:hover{
+   transform:translateY(-2px);
+   box-shadow:
+   0 0 15px rgba(255,193,7,0.35);
+}
+/* BOTTOM */
+.bottom-text{
+   color:white;
+   margin-top:22px;
+   margin-bottom:0;
+}
+.bottom-text a{
+   color:#ffc107;
+   text-decoration:none;
+   font-weight:bold;
+}
+/* MOBILE */
+@media(max-width:576px){
+   .register-card{
+      padding:28px 20px;
+   }
+   .welcome-text{
+      font-size:32px;
+   }
+   .sub-text{
+      font-size:14px;
+   }
+}

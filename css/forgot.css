@@ -1,0 +1,208 @@
+*{
+   margin:0;
+   padding:0;
+   box-sizing:border-box;
+}
+
+body{
+   font-family:Arial, sans-serif;
+}
+
+/* PAGE */
+
+.forgot-page{
+
+   height:100vh;
+
+   display:flex;
+
+   justify-content:center;
+
+   align-items:center;
+
+   padding:20px;
+
+   background-image:
+   linear-gradient(rgba(0,0,0,0.60),
+   rgba(0,0,0,0.60)),
+   url('../images/login-img.png');
+
+   background-size:cover;
+
+   background-position:center;
+
+   background-repeat:no-repeat;
+
+   overflow:hidden;
+}
+
+/* CARD */
+
+.forgot-card{
+
+   width:100%;
+
+   max-width:420px;
+
+   background:rgba(0,0,0,0.45);
+
+   border:1px solid rgba(255,193,7,0.25);
+
+   border-radius:26px;
+
+   backdrop-filter:blur(14px);
+
+   box-shadow:
+   0 0 20px rgba(255,193,7,0.15),
+   0 0 40px rgba(0,0,0,0.45);
+
+   padding:30px 24px;
+}
+
+/* LOGO */
+
+.logo-box{
+
+   width:72px;
+
+   height:72px;
+
+   border-radius:50%;
+
+   margin:auto;
+
+   margin-bottom:20px;
+
+   display:flex;
+
+   justify-content:center;
+
+   align-items:center;
+
+   background:rgba(255,255,255,0.05);
+
+   border:1px solid rgba(255,255,255,0.15);
+}
+
+.logo-box i{
+
+   color:#ffc107;
+
+   font-size:30px;
+}
+
+/* TEXT */
+
+.welcome-text{
+
+   color:white;
+
+   font-size:36px;
+
+   font-weight:700;
+}
+
+.sub-text{
+
+   color:#d6d6d6;
+
+   font-size:14px;
+
+   margin-top:8px;
+
+   margin-bottom:26px;
+}
+
+/* INPUT */
+
+.input-box{
+
+   position:relative;
+}
+
+.icon{
+
+   position:absolute;
+
+   top:50%;
+
+   left:18px;
+
+   transform:translateY(-50%);
+
+   color:#cfcfcf;
+}
+
+.form-control{
+
+   height:50px;
+
+   background:rgba(255,255,255,0.08) !important;
+
+   border:1px solid rgba(255,255,255,0.12) !important;
+
+   border-radius:14px;
+
+   color:white !important;
+
+   padding-left:50px;
+
+   font-size:15px;
+}
+
+.form-control::placeholder{
+
+   color:#bdbdbd;
+}
+
+.form-control:focus{
+
+   background:rgba(255,255,255,0.12) !important;
+
+   border-color:#ffc107 !important;
+
+   box-shadow:0 0 12px rgba(255,193,7,0.30) !important;
+}
+
+/* BUTTON */
+
+.btn-reset{
+
+   height:48px;
+
+   border-radius:14px;
+
+   font-size:16px;
+
+   font-weight:bold;
+
+   transition:0.3s;
+}
+
+.btn-reset:hover{
+
+   transform:translateY(-2px);
+
+   box-shadow:
+   0 0 15px rgba(255,193,7,0.35);
+}
+
+/* MOBILE */
+
+@media(max-width:576px){
+
+   .forgot-card{
+
+      padding:26px 18px;
+   }
+
+   .welcome-text{
+
+      font-size:30px;
+   }
+
+   .sub-text{
+
+      font-size:13px;
+   }
+}
